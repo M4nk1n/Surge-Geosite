@@ -253,6 +253,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | category-cas | https://surge.bojin.co/geosite/category-cas |
 | category-cdn-!cn | https://surge.bojin.co/geosite/category-cdn-!cn |
 | category-cdn-cn | https://surge.bojin.co/geosite/category-cdn-cn |
+| category-cn-expat | https://surge.bojin.co/geosite/category-cn-expat |
 | category-collaborate-cn | https://surge.bojin.co/geosite/category-collaborate-cn |
 | category-communication | https://surge.bojin.co/geosite/category-communication |
 | category-companies | https://surge.bojin.co/geosite/category-companies |
@@ -928,6 +929,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | meizu | https://surge.bojin.co/geosite/meizu |
 | messenger | https://surge.bojin.co/geosite/messenger |
 | meta | https://surge.bojin.co/geosite/meta |
+| meta-ai | https://surge.bojin.co/geosite/meta-ai |
 | metabrainz | https://surge.bojin.co/geosite/metabrainz |
 | metacritic | https://surge.bojin.co/geosite/metacritic |
 | metart | https://surge.bojin.co/geosite/metart |
@@ -1244,6 +1246,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | sky | https://surge.bojin.co/geosite/sky |
 | skyeng | https://surge.bojin.co/geosite/skyeng |
 | skyperfect | https://surge.bojin.co/geosite/skyperfect |
+| skyworth | https://surge.bojin.co/geosite/skyworth |
 | slack | https://surge.bojin.co/geosite/slack |
 | slideshare | https://surge.bojin.co/geosite/slideshare |
 | sling | https://surge.bojin.co/geosite/sling |
