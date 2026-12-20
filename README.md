@@ -654,6 +654,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | google-trust-services | https://surge.bojin.co/geosite/google-trust-services |
 | googlefcm | https://surge.bojin.co/geosite/googlefcm |
 | goproxy | https://surge.bojin.co/geosite/goproxy |
+| goqsystem | https://surge.bojin.co/geosite/goqsystem |
 | gracg | https://surge.bojin.co/geosite/gracg |
 | grafanalabs | https://surge.bojin.co/geosite/grafanalabs |
 | grapheneos | https://surge.bojin.co/geosite/grapheneos |
