@@ -921,6 +921,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | mdn | https://surge.bojin.co/geosite/mdn |
 | meadjohnson | https://surge.bojin.co/geosite/meadjohnson |
 | mediachinesegroup | https://surge.bojin.co/geosite/mediachinesegroup |
+| mediascope-ru | https://surge.bojin.co/geosite/mediascope-ru |
 | medium | https://surge.bojin.co/geosite/medium |
 | meduza | https://surge.bojin.co/geosite/meduza |
 | mega | https://surge.bojin.co/geosite/mega |
@@ -1312,6 +1313,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | suishouji | https://surge.bojin.co/geosite/suishouji |
 | sumkoo | https://surge.bojin.co/geosite/sumkoo |
 | suning | https://surge.bojin.co/geosite/suning |
+| suno | https://surge.bojin.co/geosite/suno |
 | supercell | https://surge.bojin.co/geosite/supercell |
 | supersonic | https://surge.bojin.co/geosite/supersonic |
 | surflite | https://surge.bojin.co/geosite/surflite |
@@ -1435,6 +1437,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | upai | https://surge.bojin.co/geosite/upai |
 | usersdrive | https://surge.bojin.co/geosite/usersdrive |
 | uu-chat | https://surge.bojin.co/geosite/uu-chat |
+| v2ex | https://surge.bojin.co/geosite/v2ex |
 | v2ray | https://surge.bojin.co/geosite/v2ray |
 | v8 | https://surge.bojin.co/geosite/v8 |
 | vancl | https://surge.bojin.co/geosite/vancl |
@@ -1537,6 +1540,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | xueqiu | https://surge.bojin.co/geosite/xueqiu |
 | xunlei | https://surge.bojin.co/geosite/xunlei |
 | xvideos | https://surge.bojin.co/geosite/xvideos |
+| yadro | https://surge.bojin.co/geosite/yadro |
 | yahoo | https://surge.bojin.co/geosite/yahoo |
 | yandex | https://surge.bojin.co/geosite/yandex |
 | ycombinator | https://surge.bojin.co/geosite/ycombinator |
