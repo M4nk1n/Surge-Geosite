@@ -1185,6 +1185,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | rferl | https://surge.bojin.co/geosite/rferl |
 | riot | https://surge.bojin.co/geosite/riot |
 | roblox | https://surge.bojin.co/geosite/roblox |
+| roborock | https://surge.bojin.co/geosite/roborock |
 | rockstar | https://surge.bojin.co/geosite/rockstar |
 | roku | https://surge.bojin.co/geosite/roku |
 | rossiyasegodnya | https://surge.bojin.co/geosite/rossiyasegodnya |
