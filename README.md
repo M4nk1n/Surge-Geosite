@@ -823,6 +823,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | kick | https://surge.bojin.co/geosite/kick |
 | kindle | https://surge.bojin.co/geosite/kindle |
 | kindle4rss | https://surge.bojin.co/geosite/kindle4rss |
+| kingdee | https://surge.bojin.co/geosite/kingdee |
 | kingkonglive | https://surge.bojin.co/geosite/kingkonglive |
 | kingsoft | https://surge.bojin.co/geosite/kingsoft |
 | kinopoisk | https://surge.bojin.co/geosite/kinopoisk |
@@ -1011,6 +1012,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | nexo | https://surge.bojin.co/geosite/nexo |
 | nexon | https://surge.bojin.co/geosite/nexon |
 | nexusmods | https://surge.bojin.co/geosite/nexusmods |
+| nfnews | https://surge.bojin.co/geosite/nfnews |
 | nga | https://surge.bojin.co/geosite/nga |
 | nginx | https://surge.bojin.co/geosite/nginx |
 | ngrok | https://surge.bojin.co/geosite/ngrok |
@@ -1535,6 +1537,7 @@ This conversion ensures real-time updates and compatibility with Surge configura
 | ximalaya | https://surge.bojin.co/geosite/ximalaya |
 | xingkongwuxianmedia | https://surge.bojin.co/geosite/xingkongwuxianmedia |
 | xingrz | https://surge.bojin.co/geosite/xingrz |
+| xinhua | https://surge.bojin.co/geosite/xinhua |
 | xnxx | https://surge.bojin.co/geosite/xnxx |
 | xtom | https://surge.bojin.co/geosite/xtom |
 | xueersi | https://surge.bojin.co/geosite/xueersi |
